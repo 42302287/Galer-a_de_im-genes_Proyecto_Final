@@ -50,14 +50,7 @@ public class visorController {
     private int indiceActual;
 
     // Recibe datos desde GaleriaController
-    public void iniciarDatos(
-            ArrayList<String> rutas,
-            ArrayList<Double> mb,
-            ArrayList<String> categoria,
-            ArrayList<Long> bytes,
-            ArrayList<String> fecha,
-            int indice
-    ) {
+    public void iniciarDatos(ArrayList<String> rutas,ArrayList<Double> mb,ArrayList<String> categoria,ArrayList<Long> bytes,ArrayList<String> fecha,int indice) {
 
         this.listaImagenes = rutas;
         this.listaMB = mb;
@@ -146,10 +139,7 @@ private void mostrarImagen() {
     @FXML
     private void cerrarVisor() {
 
-        Stage stage
-                = (Stage) btnCerrar
-                        .getScene()
-                        .getWindow();
+        Stage stage=(Stage) btnCerrar.getScene().getWindow();
 
         stage.close();
     }
